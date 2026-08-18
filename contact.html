@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Atelier Woodworks</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span>ATELIER</span>
+            <small>WOODWORKS</small>
+        </a>
+
+        <button class="nav-toggle" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Projects</a>
+            <a class="active" href="contact.html">Contact</a>
+            <a class="nav-cta" href="contact.html">Start a Project</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero contact-hero">
+            <div>
+                <p class="eyebrow light">Start a project</p>
+
+                <h1>
+                    Tell us about<br>
+                    <em>your space.</em>
+                </h1>
+            </div>
+
+            <img
+                src="assets/img/hero.jpeg"
+                alt="Refined custom interior"
+            >
+        </section>
+
+        <section class="section contact-section">
+
+            <div class="contact-intro">
+                <p class="eyebrow">Enquiries</p>
+
+                <h2>
+                    Let's begin<br>
+                    <em>with a conversation.</em>
+                </h2>
+
+                <p>
+                    Tell us what you are imagining, where the project is located and
+                    when you hope to begin.
+                </p>
+
+                <div class="contact-details">
+
+                    <p>
+                        <strong>Email</strong>
+                        <a href="mailto:hello@atelierwoodworks.example">
+                            hello@atelierwoodworks.example
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Studio</strong>
+                        By appointment<br>
+                        Monday — Friday
+                    </p>
+
+                </div>
+            </div>
+
+            <form class="project-form" id="projectForm">
+
+                <label>
+                    Full name
+                    <input
+                        name="name"
+                        type="text"
+                        placeholder="Your name"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Email
+                    <input
+                        name="email"
+                        type="email"
+                        placeholder="you@example.com"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Phone
+                    <input
+                        name="phone"
+                        type="tel"
+                        placeholder="+1 000 000 0000"
+                    >
+                </label>
+
+                <label>
+                    Project type
+                    <select name="type">
+                        <option>Custom cabinetry</option>
+                        <option>Kitchen</option>
+                        <option>Built-ins</option>
+                        <option>Architectural millwork</option>
+                        <option>Other</option>
+                    </select>
+                </label>
+
+                <label>
+                    Project location
+                    <input
+                        name="location"
+                        type="text"
+                        placeholder="City / Region"
+                    >
+                </label>
+
+                <label>
+                    Tell us about the project
+                    <textarea
+                        name="message"
+                        rows="5"
+                        placeholder="A few words about your space, scope and timeline..."
+                    ></textarea>
+                </label>
+
+                <button class="button button-dark" type="submit">
+                    Send enquiry <span>↗</span>
+                </button>
+
+                <p
+                    class="form-status"
+                    id="formStatus"
+                    role="status"
+                ></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+                <span>ATELIER</span>
+                <small>WOODWORKS</small>
+
+                <p>
+                    Fine carpentry & architectural millwork.
+                </p>
+            </div>
+
+            <div>
+                <p class="footer-title">Navigate</p>
+
+                <a href="about.html">About</a>
+                <a href="gallery.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <p class="footer-title">Connect</p>
+
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+            </div>
+
+            <div>
+                <p class="footer-title">Studio</p>
+
+                <p>
+                    By appointment<br>
+                    Monday — Friday<br>
+                    09:00 — 17:00
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Atelier Woodworks</span>
+            <span>Crafted with purpose.</span>
+        </div>
+
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
